@@ -1,0 +1,175 @@
+<header>
+  
+<div class="menu">
+<table>
+<tr>
+<td><img [src]="logoUrl" class="logo" alt="Site logo" *ngIf="logoUrl">
+
+
+<td>
+<input type="text" class="search" name="search" placeholder="Search"><button type="submit"><i class="fa fa-search"></i></button>
+</td>
+<td>
+<span>
+<div class="navbar">
+  <div class="dropdown">
+    <button class="dropbtn">Account 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content" id="content">
+      <a href="#">Profile</a>
+      <a href="#">Orders</a>
+      <a href="#">Wishlist</a>
+      <a href="#">LogIn/LogOut</a>
+    </div>
+  </div> 
+
+<div class="dropdown">
+  <button class="dropbtn cart">
+    <i class="fa fa-shopping-cart"></i> 
+    <span class="value">{{ cartCount }}</span>
+  </button>
+
+  <div class="dropdown-content cart-content">
+    <a>
+      <ul *ngFor="let item of cartItems">
+        <li>
+          <img [src]="item.productDetails?.productImageUrl" alt="Item">
+        </li>
+        <li>
+          <span class="title">{{ item.productDetails?.productName }}</span>
+          <span class="sub-title">
+            <i class=""></i>  {{ item.productDetails?.productPrice }} $ × {{ item.quantity }}
+
+          </span>
+        </li>
+        <li>
+          <i class="fa fa-times" (click)="removeItem(item.id)" style="cursor:pointer;"></i>
+        </li>
+      </ul>
+
+      <ng-container *ngIf="cartItems.length > 0">
+         <div style="display: flex; justify-content: space-between; align-items: center; padding: 0 30px; margin-top: 0px;">
+        <button type="submit" class="btn1"  [routerLink]="['/checkout']" >CheckOut</button>
+           <strong style="font-size: 14px;  margin-top: -10px;">Total: {{ cartTotal | number:'1.2-2' }} $</strong>
+          </div>
+      </ng-container>
+
+      <ng-template #emptyCart>
+        <p class="empty-message">Votre panier est vide 😢</p>
+      </ng-template>
+    </a>
+  </div>
+</div>
+
+
+
+</div>
+</span>
+</td>
+</tr>
+</table>
+</div>
+<div class="topnav" id="myTopnav" >
+  <div class="dropdown">
+    <button class="dropbtn" (click)="showAllProducts()">
+      Tous les produits
+    </button>
+  </div>
+<div class="dropdown" *ngFor="let parent of parentCategories">
+  <button class="dropbtn" (click)="navigateToProducts(parent.categoryId)">
+    {{ parent.categoryName }}
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-content" *ngIf="childCategories[parent.categoryId]?.length">
+    <a id="content"
+     *ngFor="let child of childCategories[parent.categoryId]" (click)="navigateToProducts(child.categoryId); $event.stopPropagation()">
+      {{ child.categoryName }}
+    </a>
+  </div>
+</div>
+
+</div>
+
+
+
+  
+ 
+  
+  <div class="dropdown responsive">
+    <button class="dropbtn"><i class="fa fa-shopping-cart"></i><span class="value">2</span>
+    </button>
+    <div class="dropdown-content">
+      <a>
+            <ul>
+      <li>
+      <img src="https://i.ibb.co/RpnQq12/01.webp" alt="Item">
+      </li>
+      <li>
+      <span class="title">Samsung Galaxy POP</span>
+      <span class="sub-title"><i class="fa fa-rupee"></i>5999</span>
+      </li>
+      <li><i class="fa fa-trash"></i></li>
+      </ul>
+      <ul>
+      <li>
+      <img src="https://i.ibb.co/RpnQq12/01.webp" alt="Item">
+      </li>
+      <li>
+      <span class="title">Samsung Galaxy POP</span>
+      <span class="sub-title"><i class="fa fa-rupee"></i>5999</span>
+      </li>
+      <li><i class="fa fa-trash"></i></li>
+      </ul>
+      <button type="submit" class="btn1">CheckOut</button>
+      </a>
+    </div>
+  </div> 
+
+</header>
+
+<!--ADDITIONAL-->
+<div id="id01" class="modal">
+  
+  <section class="modal-content animate" action="/action_page.php" method="post">
+    <div class="imgcontainer">
+      <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">&times;</span>
+    </div>
+    </section>
+</div>
+
+
+
+<script src="js/custom.js"></script>
+<script src="js/adds.js"></script>
+
+ 
+ 
+ <script>
+  function scrollright() {
+    document.getElementById('section3').scrollLeft += 300;
+  }
+
+  function scrollleft() {
+    document.getElementById('section3').scrollLeft -= 300;
+  }
+
+  // Auto-scroll logic
+  let autoScrollDirection = 1;
+
+  function autoScroll() {
+    const container = document.getElementById('section3');
+    if (!container) return;
+
+    container.scrollLeft += 1 * autoScrollDirection;
+
+    // Inverse le sens si on atteint les extrémités
+    if (container.scrollLeft + container.offsetWidth >= container.scrollWidth) {
+      autoScrollDirection = -1;
+    } else if (container.scrollLeft <= 0) {
+      autoScrollDirection = 1;
+    }
+  }
+
+  setInterval(autoScroll, 20); // défilement toutes les 20ms
+</script>

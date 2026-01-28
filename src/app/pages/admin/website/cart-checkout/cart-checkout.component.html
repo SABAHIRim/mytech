@@ -1,0 +1,181 @@
+<div id="receipt-content"> <!-- 👈 ID important -->
+
+<main class="container">
+
+  <h1 class="heading">
+    <i class="fa fa-shopping-cart fa-lg"></i> Shopping Cart
+  </h1>
+
+  <div class="item-flex">
+    <!-- LEFT: Payment Section -->
+    <section class="checkout">
+      <h2 class="section-heading">Payment Details</h2>
+
+     <div class="payment-form">
+  <div class="payment-method">
+    <!-- Bouton carte -->
+    <button id="cardBtn" class="method" 
+            [ngClass]="{ 'selected': selectedMethod === 'card' }" 
+            (click)="selectMethod('card')">
+      <i class="fa fa-credit-card"></i>
+      <span>Credit Card</span>
+      <i class="fa fa-check-circle checkmark fill" *ngIf="selectedMethod === 'card'"></i>
+    </button>
+
+    <!-- Bouton livraison -->
+    <button id="homeBtn" class="method" 
+            [ngClass]="{ 'selected': selectedMethod === 'home' }" 
+            (click)="selectMethod('home')">
+      <i class="fa fa-truck"></i>
+      <span> Paiement à la livraison </span>
+      <i class="fa fa-check-circle checkmark fill" *ngIf="selectedMethod === 'home'"></i>
+    </button>
+  </div>
+
+
+        <!-- Formulaire de paiement -->
+       <form>
+  <div id="cardSection" *ngIf="selectedMethod === 'card'">
+    <div class="cardholder-name">
+      <label class="label-default">Cardholder Name</label>
+      <input type="text" class="input-default">
+    </div>
+
+    <div class="card-number">
+      <label class="label-default">Card Number</label>
+      <input type="number" class="input-default">
+    </div>
+
+    <div class="input-flex">
+      <div class="expire-date">
+        <label class="label-default">Expiration Date</label>
+        <div class="input-flex">
+          <input type="number" class="input-default" placeholder="MM">
+          /
+          <input type="number" class="input-default" placeholder="YY">
+        </div>
+      </div>
+      <div class="cvv">
+        <label class="label-default">CVV</label>
+        <input type="number" class="input-default">
+      </div>
+    </div>
+  </div>
+
+  <!-- Section d'adresse commune -->
+  <div id="addressSection">
+    <h3 class="section-heading">Adresse de Livraison</h3>
+
+    <label class="label-default">Nom complet</label>
+    <input type="text" class="input-default">
+
+    <label class="label-default">Adresse</label>
+    <input type="text" class="input-default">
+
+    <label class="label-default">Ville</label>
+    <input type="text" class="input-default">
+
+    <label class="label-default">Code Postal</label>
+    <input type="text" class="input-default">
+
+    <label class="label-default">Téléphone</label>
+    <input type="text" class="input-default">
+  </div>
+</form>
+      </div>
+
+      <!-- <div class="btn-wrapper">
+        <button class="btn btn-primary"><b>Pay</b> $<span id="payAmount">2.15</span></button>
+      </div> -->
+    </section>
+
+    <!-- RIGHT: Cart Summary -->
+    <section class="cart">
+      <div class="cart-item-box">
+        <h2 class="section-heading">Order Summary</h2>
+
+        <div class="product-card" *ngFor="let item of cartItems">
+          <div class="card">
+            <div class="img-box">
+              <img [src]="item.image" [alt]="item.name" class="product-img" width="80">
+            </div>
+
+            <div class="detail">
+              <h4 class="product-name">{{ item.name }}</h4>
+              <div class="wrapper">
+                <div class="product-qty">
+                  <button (click)="decrement(item)">
+                    <i class="fa fa-minus"></i>
+                  </button>
+                  <span id="quantity">{{ item.quantity }}</span>
+                  <button (click)="increment(item)">
+                    <i class="fa fa-plus"></i>
+                  </button>
+                </div>
+                <div class="price">
+                  <span id="price">{{ item.price }} $</span>
+                </div>
+              </div>
+            </div>
+
+            <button class="product-close-btn" (click)="removeItem(item)">
+              <i class="fa fa-times"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+<div class="wrapper">
+
+
+
+  <div class="wrapper-vertical">
+
+  <!-- 1️⃣ Section CODE PROMO -->
+  <div class="discount-token-section">
+    <label for="discount-token" class="label-default">Gift Card / Discount Code</label>
+    <div class="wrapper-flex">
+      <input type="text" id="discount-token" class="input-default" [(ngModel)]="promoCode">
+      <button class="btn btn-outline" (click)="applyPromoCode()">Apply</button>
+    </div>
+    <p class="promo-message" *ngIf="promoMessage">{{ promoMessage }}</p>
+  </div>
+
+  <!-- 2️⃣ Section TOTAUX -->
+  <div class="amount-section">
+    <div class="subtotal">
+      <span>Subtotal</span> <span>{{ subtotal.toFixed(2) }} $</span>
+    </div>
+    <div class="tax">
+      <span>Tax</span> <span>{{ tax.toFixed(2) }} $</span>
+    </div>
+    <div class="shipping">
+      <span>Shipping</span> <span>0.00 $</span>
+    </div>
+    <div class="total">
+      <span>Total</span>
+      <ng-container *ngIf="discountType; else noDiscount">
+        <span class="old-price">{{ (subtotal + tax).toFixed(2) }} $</span>
+        <span class="new-price">{{ newTotal.toFixed(2) }} $</span>
+      </ng-container>
+      <ng-template #noDiscount>
+        <span>{{ newTotal.toFixed(2) }} $</span>
+      </ng-template>
+    </div>
+  </div>
+
+
+
+
+
+
+
+        </div><br>
+      </div><br>
+      <div class="btn-wrapper">
+        <button class="btn btn-primary" (click)="confirmOrder()" ><b>Confirme la commande</b></button>
+      </div>
+    </section>
+  </div>
+</main>
+</div>
+

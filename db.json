@@ -1,0 +1,443 @@
+{
+  "Category": [
+    {
+      "categoryId": 1,
+      "categoryName": "Ordinateurs",
+      "parentCategoryId": 0,
+      "userId": null,
+      "id": "3f7a"
+    },
+    {
+      "categoryId": 2,
+      "categoryName": "Composants",
+      "parentCategoryId": 0,
+      "userId": null,
+      "id": "9d24"
+    },
+    {
+      "categoryId": 3,
+      "categoryName": "Périphériques",
+      "parentCategoryId": 0,
+      "userId": null,
+      "id": "d18d"
+    },
+    {
+      "categoryId": 4,
+      "categoryName": "Réseaux",
+      "parentCategoryId": 0,
+      "userId": null,
+      "id": "bfb3"
+    },
+    {
+      "categoryId": 5,
+      "categoryName": "Stockage",
+      "parentCategoryId": 0,
+      "userId": null,
+      "id": "7077"
+    },
+    {
+      "categoryId": 6,
+      "categoryName": "Accessoires",
+      "parentCategoryId": 0,
+      "userId": null,
+      "id": "ec2e"
+    },
+    {
+      "categoryId": 7,
+      "categoryName": "PC de Bureau",
+      "parentCategoryId": 1,
+      "userId": null,
+      "id": "88a4"
+    },
+    {
+      "categoryId": 8,
+      "categoryName": "PC Portables",
+      "parentCategoryId": 1,
+      "userId": null,
+      "id": "32a9"
+    },
+    {
+      "categoryId": 9,
+      "categoryName": "Cartes Graphiques",
+      "parentCategoryId": 2,
+      "userId": null,
+      "id": "d2bc"
+    },
+    {
+      "categoryId": 10,
+      "categoryName": "Processeurs",
+      "parentCategoryId": 2,
+      "userId": null,
+      "id": "a07a"
+    }
+  ],
+  "Product": [
+    {
+      "id": "p001",
+      "productId": 1001,
+      "productSku": "PC-GAMER-001",
+      "productName": "PC Gamer Ryzen 7 / RTX 4070",
+      "productPrice": 1499.99,
+      "productShortName": "Gamer R7",
+      "productDescription": "PC de jeu haute performance avec Ryzen 7, 16 Go RAM, RTX 4070.",
+      "createdDate": "2025-05-29T10:00:00.000",
+      "deliveryTimeSpan": "48",
+      "categoryId": 7,
+      "productImageUrl": "https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/g/a/gabinete-gamer-msi-120a-preto-rgb-pichau-009.jpg",
+      "categoryName": "PC de Bureau"
+    },
+    {
+      "id": "p002",
+      "productId": 1002,
+      "productSku": "SSD-1TB-SAMSUNG",
+      "productName": "Samsung 980 PRO 1TB NVMe SSD",
+      "productPrice": 129.99,
+      "productShortName": "SSD 1TB",
+      "productDescription": "Disque SSD ultra-rapide NVMe PCIe 4.0 pour performances extrêmes.",
+      "createdDate": "2025-05-29T10:05:00.000",
+      "deliveryTimeSpan": "24",
+      "categoryId": "5",
+      "productImageUrl": "https://yaratech.ma/wp-content/uploads/2023/10/Samsung-SSD-980-Pro-yaratech.ma_.jpg",
+      "categoryName": "Unknown"
+    },
+    {
+      "id": "p003",
+      "productId": 1003,
+      "productSku": "GPU-RTX3060-MSI",
+      "productName": "MSI RTX 3060 Ventus 2X 12GB",
+      "productPrice": 349,
+      "productShortName": "RTX 3060",
+      "productDescription": "Carte graphique performante pour gaming Full HD / 1440p.",
+      "createdDate": "2025-05-29T10:10:00.000",
+      "deliveryTimeSpan": "72",
+      "categoryId": 9,
+      "productImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk7GMToO3LPWA9a06Cip_ejwSG6LNT1NeAvw&s",
+      "categoryName": "Cartes Graphiques"
+    },
+    {
+      "id": "p004",
+      "productId": 1004,
+      "productSku": "PROC-I5-12400F",
+      "productName": "Intel Core i5-12400F",
+      "productPrice": 179,
+      "productShortName": "i5 12400F",
+      "productDescription": "Processeur 6 cœurs 12 threads idéal pour les tâches multitâches et le gaming.",
+      "createdDate": "2025-05-29T10:15:00.000",
+      "deliveryTimeSpan": "36",
+      "categoryId": 10,
+      "productImageUrl": "https://www.ultrapc.ma/22862/intel-core-i5-12400f-25-ghz-44-ghz.jpg",
+      "categoryName": "Processeurs"
+    },
+    {
+      "id": "p005",
+      "productId": 1005,
+      "productSku": "PC-GAMER-002",
+      "productName": "PC Gamer AMD Ryzen 7 5700X / RTX 4070 TUF",
+      "productPrice": 1599,
+      "productShortName": "Gamer R7 TUF",
+      "productDescription": "Configuration équilibrée avec Ryzen 7 5700X, RTX 4070 TUF, 32 Go RAM, SSD 1TB.",
+      "createdDate": "2025-05-29T10:20:00.000",
+      "deliveryTimeSpan": "48",
+      "categoryId": 7,
+      "productImageUrl": "https://www.progear.ma/4978-tm_product_lg/pc-gamer-polyvalent-amd-ryzen-7-5700x-rtx-4070-tuf-32-go-ram-ssd-1tb-refroidissement-argb.jpg",
+      "categoryName": "PC de Bureau"
+    },
+    {
+      "id": "p006",
+      "productId": 1006,
+      "productSku": "PC-GAMER-003",
+      "productName": "PC Gamer AMD Ryzen 7 9700X / RTX 4070",
+      "productPrice": 21750,
+      "productShortName": "Gamer R7 9700X",
+      "productDescription": "PC haut de gamme avec Ryzen 7 9700X, RTX 4070, 32 Go DDR5, SSD 1TB.",
+      "createdDate": "2025-05-29T10:25:00.000",
+      "deliveryTimeSpan": "72",
+      "categoryId": 7,
+      "productImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsN3mHhEJB5MTgFWz9tPTryynKVfFu6bTLHA&s",
+      "categoryName": "PC de Bureau"
+    },
+    {
+      "id": "p007",
+      "productId": 1007,
+      "productSku": "PC-GAMER-004",
+      "productName": "PC Gamer AMD Ryzen 7 5700X3D / RTX 4070",
+      "productPrice": 15999,
+      "productShortName": "Gamer R7 5700X3D",
+      "productDescription": "PC gaming avec Ryzen 7 5700X3D, RTX 4070, 16 Go RAM, SSD 512GB.",
+      "createdDate": "2025-05-29T10:30:00.000",
+      "deliveryTimeSpan": "48",
+      "categoryId": 7,
+      "productImageUrl": "https://www.fiercepc.co.uk/media/catalog/product/cache/8b8295763f7dd0acbbe74cee8b9ed8d0/t/e/tecware_vxl_evo_gpu_purple_standard_panel.png",
+      "categoryName": "PC de Bureau"
+    },
+    {
+      "id": "p008",
+      "productId": 1008,
+      "productSku": "PC-GAMER-005",
+      "productName": "PC Gamer AMD Ryzen 7 7800X3D / RTX 4070 SUPER",
+      "productPrice": 21990,
+      "productShortName": "Gamer R7 7800X3D",
+      "productDescription": "Configuration haut de gamme avec Ryzen 7 7800X3D, RTX 4070 SUPER, 32 Go DDR5, SSD 1TB.",
+      "createdDate": "2025-05-29T10:35:00.000",
+      "deliveryTimeSpan": "72",
+      "categoryId": 7,
+      "productImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLcWxGdDjDyBxYxXakx8FJ2-Y3rw-lNNmU6A&s",
+      "categoryName": "PC de Bureau"
+    }
+  ],
+  "discountProductList": [
+    {
+      "productName": "Lenovo ThinkPad X1 Carbon",
+      "productImageUrl": "https://i.ibb.co/RpnQq12/01.webp",
+      " productPrice": 99999,
+      " oldPrice": 109999,
+      "productRating": 1200,
+      " stars": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "emptyStars": [
+        1
+      ],
+      "id": "425c"
+    },
+    {
+      "productName": "Apple Magic Keyboard",
+      "productImageUrl": "https://i.ibb.co/x7mNFvp/05.webp",
+      "productPrice": 8999,
+      "oldPrice": null,
+      "productRating": 800,
+      "stars": [
+        1,
+        2,
+        3
+      ],
+      "emptyStars": [
+        1,
+        2
+      ],
+      "id": "62de"
+    },
+    {
+      "productName": "Logitech MX Master 3 Mouse",
+      "productImageUrl": "https://i.ibb.co/jGxYmxS/02.webp",
+      "productPrice": 7499,
+      "oldPrice": 7999,
+      "productRating": 950,
+      "stars": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "emptyStars": [],
+      "id": "04d1"
+    },
+    {
+      "productName": "Samsung 32' Curved Monitor",
+      "productImageUrl": "https://i.ibb.co/Mgjcss5/03.webp",
+      " productPrice": 15999,
+      "oldPrice": 17999,
+      "productRating": 400,
+      "stars": [
+        1,
+        2,
+        3
+      ],
+      "emptyStars": [
+        1,
+        2
+      ],
+      "id": "67b2"
+    }
+  ],
+  "Cart": [
+    {
+      "id": "14d6",
+      "userId": 1,
+      "productId": 1002,
+      "quantity": 3,
+      "name": "Samsung 980 PRO 1TB NVMe SSD",
+      "price": 129.99,
+      "image": "https://yaratech.ma/wp-content/uploads/2023/10/Samsung-SSD-980-Pro-yaratech.ma_.jpg"
+    },
+    {
+      "id": "bfc3",
+      "userId": 1,
+      "productId": 1007,
+      "quantity": 2,
+      "name": "PC Gamer AMD Ryzen 7 5700X3D / RTX 4070",
+      "price": 15999,
+      "image": "https://www.fiercepc.co.uk/media/catalog/product/cache/8b8295763f7dd0acbbe74cee8b9ed8d0/t/e/tecware_vxl_evo_gpu_purple_standard_panel.png"
+    },
+    {
+      "id": "3ee3",
+      "userId": 1,
+      "productId": 1002,
+      "quantity": 3,
+      "name": "Samsung 980 PRO 1TB NVMe SSD",
+      "price": 129.99,
+      "image": "https://yaratech.ma/wp-content/uploads/2023/10/Samsung-SSD-980-Pro-yaratech.ma_.jpg"
+    }
+  ],
+  "Logo": [
+    {
+      "id": "1",
+      "name": "SiteLogo",
+      "url": "https://i.ibb.co/bc75Fx9/basket-Tech-1.png"
+    }
+  ],
+  "PromoCodes": [
+    {
+      "id": "1",
+      "code": "WELCOME10",
+      "description": "10% de réduction sur votre première commande",
+      "discountType": "percentage",
+      "value": 10,
+      "maxUsage": 100,
+      "usedCount": 34,
+      "expiresAt": "2025-12-31T23:59:59Z",
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "code": "FREESHIP",
+      "description": "Livraison gratuite sans minimum d'achat",
+      "discountType": "free_shipping",
+      "value": 0,
+      "maxUsage": 500,
+      "usedCount": 278,
+      "expiresAt": "2026-01-15T23:59:59Z",
+      "isActive": true
+    },
+    {
+      "id": "3",
+      "code": "BLACKFRIDAY50",
+      "description": "-50 DH sur tout le panier",
+      "discountType": "fixed",
+      "value": 50,
+      "maxUsage": 50,
+      "usedCount": 49,
+      "expiresAt": "2025-11-30T23:59:59Z",
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "code": "EXPIREDSAMPLE",
+      "description": "Exemple expiré",
+      "discountType": "percentage",
+      "value": 15,
+      "maxUsage": 10,
+      "usedCount": 10,
+      "expiresAt": "2024-12-31T23:59:59Z",
+      "isActive": false
+    }
+  ],
+  "Orders": [
+    {
+      "orderId": "ORD-001",
+      "userId": 1,
+      "items": [
+        {
+          "productId": 1002,
+          "productName": "Samsung 980 PRO 1TB NVMe SSD",
+          "productPrice": 129.99,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 129.99,
+      "tax": 0.1,
+      "discount": 0,
+      "newTotal": 130.09,
+      "paymentMethod": "card",
+      "deliveryAddress": {
+        "name": "Mohamed Bensalem",
+        "address": "123 Rue Centrale",
+        "city": "Casablanca",
+        "postalCode": "20000",
+        "phone": "0600000000"
+      },
+      "createdAt": "2025-06-10T15:42:00.000Z",
+      "id": "5ec6"
+    },
+    {
+      "id": "0213",
+      "orderId": "ORD-82195",
+      "userId": 1,
+      "items": [
+        {
+          "productId": 1002,
+          "productName": "Samsung 980 PRO 1TB NVMe SSD",
+          "productPrice": 129.99,
+          "quantity": 2
+        },
+        {
+          "productId": 1007,
+          "productName": "PC Gamer AMD Ryzen 7 5700X3D / RTX 4070",
+          "productPrice": 15999,
+          "quantity": 2
+        },
+        {
+          "productId": 1002,
+          "productName": "Samsung 980 PRO 1TB NVMe SSD",
+          "productPrice": 129.99,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 32647.95,
+      "tax": 0.1,
+      "discount": 0,
+      "newTotal": 32648.05,
+      "paymentMethod": "card",
+      "deliveryAddress": {
+        "name": "",
+        "address": "",
+        "city": "",
+        "postalCode": "",
+        "phone": ""
+      },
+      "createdAt": "2025-06-13T03:34:07.042Z"
+    },
+    {
+      "id": "e8a2",
+      "orderId": "ORD-25807",
+      "userId": 1,
+      "items": [
+        {
+          "productId": 1002,
+          "productName": "Samsung 980 PRO 1TB NVMe SSD",
+          "productPrice": 129.99,
+          "quantity": 3
+        },
+        {
+          "productId": 1007,
+          "productName": "PC Gamer AMD Ryzen 7 5700X3D / RTX 4070",
+          "productPrice": 15999,
+          "quantity": 2
+        },
+        {
+          "productId": 1002,
+          "productName": "Samsung 980 PRO 1TB NVMe SSD",
+          "productPrice": 129.99,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 32777.94,
+      "tax": 0.1,
+      "discount": 10,
+      "newTotal": 29500.246,
+      "paymentMethod": "card",
+      "deliveryAddress": {
+        "name": "",
+        "address": "",
+        "city": "",
+        "postalCode": "",
+        "phone": ""
+      },
+      "createdAt": "2025-07-05T01:27:44.311Z"
+    }
+  ]
+}

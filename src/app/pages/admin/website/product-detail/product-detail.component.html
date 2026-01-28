@@ -1,0 +1,65 @@
+<!-- <div *ngIf="product" class="product-detail">
+  <h2>{{ product.productName }}</h2>
+  <img [src]="product.productImageUrl" alt="{{ product.productName }}" width="300">
+  <p>{{ product.productDescription }}</p>
+  <p><strong>Prix :</strong> {{ product.productPrice }} $</p>
+</div> -->
+<div class="pd-wrap" *ngIf="product">
+  <div class="container">
+    <div class="heading-section">
+      <h2>{{ product.productName }}</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6">
+        <div id="slider" class="owl-carousel product-slider">
+          <div class="item">
+            <img [src]="product.productImageUrl" />
+          </div>
+          <!-- 👇 Ajouter d'autres images ici si disponibles -->
+        </div>
+
+        <div id="thumb" class="owl-carousel product-thumb mt-3">
+          <div class="item">
+            <img [src]="product.productImageUrl" />
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="product-dtl">
+          <div class="product-info">
+            <div class="product-name">{{ product.productShortName }}</div>
+            <div class="reviews-counter">
+              <div class="rate">
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star"></span>
+                <span class="fa fa-star"></span>
+              </div>
+              <span>(3 Reviews)</span>
+            </div>
+            <div class="product-price-discount">
+              <span>{{ product.productPrice }} $</span>
+              <span class="line-through">{{ product.productPrice + 200 }} $</span>
+            </div>
+          </div>
+
+          <p>{{ product.productDescription }}</p>
+
+          <div class="product-count">
+            <label>Quantité</label>
+            <form action="#" class="display-flex">
+              <div class="qtyminus">-</div>
+              <input type="text" name="quantity" value="1" class="qty">
+              <div class="qtyplus">+</div>
+            </form>
+            <a href="#" class="round-black-btn">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

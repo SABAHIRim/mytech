@@ -1,0 +1,54 @@
+
+
+
+<body>
+
+
+
+
+
+
+
+<br><br><br><br><br><br>
+<div class="category-header">
+  
+</div>
+
+<section class="section2">
+  <div class="deal-card" *ngFor="let product of products ">
+    <div class="image-container">
+      <a [routerLink]="['/product-detail', product.productId]">
+      <img [src]="product.productImageUrl" alt="{{ product.productName }}">
+      </a>
+      <a href="#" class="like-button"><i class="fa fa-heart-o"></i></a>
+    </div>
+
+    <span [routerLink]="['/product-detail', product.productId]" class="title">{{ product.productName }}</span>
+    <span class="sub-title">{{ product.productDescription }}</span>
+
+    <div class="rating">
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star"></span>
+      <span class="fa fa-star"></span>
+      (1,030)
+    </div>
+
+    <div class="price-cart">
+      <a href="#" class="btn1">{{ product.productPrice }} $</a>
+      <a (click)="addToCart(product.productId)" class="cart-button" title="Ajouter au panier">
+  <i class="fa fa-shopping-cart"></i>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+ 
+ </body>
+
+
+
+
+

@@ -1,0 +1,308 @@
+/* General reset and typography */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  border-radius: 8px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Flex Layout */
+.item-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.checkout {
+  flex: 2;
+}
+
+.cart {
+  flex: 1.5;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Section Headings */
+.section-heading {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Payment Method Buttons */
+.payment-method {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.method {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #fff;
+  font-weight: 500;
+  transition: border 0.3s ease;
+}
+
+.method.selected {
+  border-color: #007bff;
+  background-color: #e6f0ff;
+}
+
+.method .checkmark {
+  font-size: 16px;
+  color: #007bff;
+}
+
+.method .checkmark.fill {
+  display: inline;
+}
+
+.method .checkmark:not(.fill) {
+  display: none;
+}
+
+.method.selected .checkmark.fill {
+  display: inline;
+}
+
+.payment-form {
+  margin-bottom: 20px;
+}
+
+.label-default {
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.input-default {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.input-flex {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-wrapper {
+  text-align: center;
+}
+
+.btn {
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #2979ff;
+  color: #fff;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #005ee0;
+}
+ .btn-outline:hover{
+        background:#005ee0 ;
+        color: white;
+    }
+
+.btn-outline {
+  /* border: 1px solid #ccc;
+  background-color: #fff;
+  color: #333;
+  padding: 0px 16px;
+  border-radius: 5px;
+  cursor: pointer; */
+   padding: 10px 25px;
+    color: #005ee0;
+      background-color: #fff;
+        padding: 8px 20px;
+  border: 1px solid #005ee0;
+
+
+}
+
+/* Cart Items */
+.cart-item-box {
+  margin-bottom: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #fff;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  position: relative;
+}
+
+.img-box {
+  flex-shrink: 0;
+}
+
+.product-img {
+  border-radius: 6px;
+}
+
+.detail {
+  flex-grow: 1;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 5px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-qty button {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.discount-token {
+  margin-bottom: 20px;
+}
+
+.wrapper-flex {
+  gap: 20px;
+  
+}
+
+.amount {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.amount div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.amount .total {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+
+
+
+
+.wrapper-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.discount-token-section {
+  padding: 20px;
+  background-color: #f1f8ff;
+  border-radius: 8px;
+  border: 1px solid #dce8f5;
+}
+
+.amount-section {
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.amount-section > div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.amount-section .total {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  margin-left: 10px;
+}
+
+.new-price {
+  color: green;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.promo-message {
+  color: green;
+  margin-top: 10px;
+  font-size: 14px;
+}

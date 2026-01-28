@@ -1,0 +1,4 @@
+{
+  "/api/BigBasket/GetAllCategory": "/BigBasket/GetAllCategory",
+  "/api/BigBasket/GetAllProducts": "/BigBasket/GetAllProducts"
+}
